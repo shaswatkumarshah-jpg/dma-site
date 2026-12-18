@@ -7,16 +7,16 @@
   },
   "team": [
     {
-      "name": "Team Member 1",
+      "name": "MINION HEAD",
       "role": "Designation",
       "bio": "",
-      "photo": ""
+      "photo": "assets/images/img_1343.jpg"
     },
     {
-      "name": "Team Member 2",
+      "name": "MANISH malhotra ",
       "role": "Designation",
-      "bio": "",
-      "photo": ""
+      "bio": "the Designer ",
+      "photo": "assets/images/img_1344.jpg"
     },
     {
       "name": "Team Member 3",
