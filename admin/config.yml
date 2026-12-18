@@ -1,0 +1,71 @@
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: /
+logo_url: /assets/images/blueprint.png
+media_folder: assets/images
+public_folder: assets/images
+
+collections:
+  - name: website
+    label: Website content
+    editor:
+      preview: false
+    files:
+      - name: site
+        label: Team, projects & reviews
+        file: content/site.json
+        format: json
+        fields:
+          - label: Founder
+            name: founder
+            widget: object
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Role, name: role, widget: string }
+              - { label: Short bio, name: bio, widget: text }
+              - { label: Photo, name: photo, widget: image, required: false }
+
+          - label: Team members
+            name: team
+            widget: list
+            required: false
+            summary: "{{fields.name}} – {{fields.role}}"
+            fields:
+              - { label: Name, name: name, widget: string }
+              - { label: Role (e.g. Senior Architect), name: role, widget: string, required: false }
+              - { label: Short bio (optional), name: bio, widget: text, required: false }
+              - { label: Photo (portrait works best), name: photo, widget: image, required: false }
+
+          - label: Projects
+            name: projects
+            widget: list
+            summary: "{{fields.title}} ({{fields.category}})"
+            fields:
+              - { label: Project name, name: title, widget: string }
+              - label: Category
+                name: category
+                widget: select
+                options:
+                  - { label: Architecture, value: architecture }
+                  - { label: Interiors, value: interior }
+                  - { label: Landscape, value: landscape }
+              - { label: Main photo, name: image, widget: image }
+              - { label: Location (optional), name: location, widget: string, required: false }
+              - { label: Year (optional), name: year, widget: string, required: false }
+              - label: Tile size in the gallery
+                name: size
+                widget: select
+                default: normal
+                options: [normal, large, wide, tall]
+
+          - label: Client reviews
+            name: testimonials
+            widget: list
+            summary: "{{fields.name}}: {{fields.text}}"
+            fields:
+              - { label: Review text, name: text, widget: text }
+              - { label: Client name, name: name, widget: string, required: false }
+              - { label: City / project, name: place, widget: string, required: false }
+              - { label: Photo (optional), name: photo, widget: image, required: false }

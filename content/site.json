@@ -1,0 +1,108 @@
+{
+  "founder": {
+    "name": "Ar. Dhananjay Malhotra",
+    "role": "Founder & Principal Architect",
+    "bio": "Ar. Dhananjay Malhotra leads the practice with a focus on thoughtful architecture, interiors and customized spaces shaped around client requirements.",
+    "photo": "assets/images/Screenshot 2026-09-20 192403.png"
+  },
+  "team": [
+    {
+      "name": "Team Member 1",
+      "role": "Designation",
+      "bio": "",
+      "photo": ""
+    },
+    {
+      "name": "Team Member 2",
+      "role": "Designation",
+      "bio": "",
+      "photo": ""
+    },
+    {
+      "name": "Team Member 3",
+      "role": "Designation",
+      "bio": "",
+      "photo": ""
+    },
+    {
+      "name": "Team Member 4",
+      "role": "Designation",
+      "bio": "",
+      "photo": ""
+    },
+    {
+      "name": "Team Member 5",
+      "role": "Designation",
+      "bio": "",
+      "photo": ""
+    },
+    {
+      "name": "Team Member 6",
+      "role": "Designation",
+      "bio": "",
+      "photo": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Residential Architecture",
+      "category": "architecture",
+      "image": "assets/images/unsplash_1600585154340-be6161a56a0c_6bc8f8.jpg",
+      "size": "large",
+      "location": "",
+      "year": ""
+    },
+    {
+      "title": "Contemporary Residence",
+      "category": "interior",
+      "image": "assets/images/unsplash_1486325212027-8081e485255e_6bc8f8.jpg",
+      "size": "normal",
+      "location": "",
+      "year": ""
+    },
+    {
+      "title": "Landscape Project",
+      "category": "landscape",
+      "image": "assets/images/unsplash_1618221195710-dd6b41faaea6_6bc8f8.jpg",
+      "size": "normal",
+      "location": "",
+      "year": ""
+    },
+    {
+      "title": "Interior Project",
+      "category": "interior",
+      "image": "assets/images/unsplash_1580587771525-78b9dba3b914_6bc8f8.jpg",
+      "size": "wide",
+      "location": "",
+      "year": ""
+    },
+    {
+      "title": "Private Residence",
+      "category": "architecture",
+      "image": "assets/images/unsplash_1504307651254-35680f356dfd_6bc8f8.jpg",
+      "size": "tall",
+      "location": "",
+      "year": ""
+    }
+  ],
+  "testimonials": [
+    {
+      "text": "People signing him—you’ll be in good hands.",
+      "name": "Google Review",
+      "place": "Jaipur",
+      "photo": "assets/images/unsplash_1494790108377-be9c29b29330_fab751.jpg"
+    },
+    {
+      "text": "I recommend him for all kinds of exterior and interior work.",
+      "name": "Google Review",
+      "place": "Jaipur",
+      "photo": "assets/images/unsplash_1507003211169-0a1dd7228f2d_fab751.jpg"
+    },
+    {
+      "text": "Good experience, young and fresh ideas and proactive team.",
+      "name": "Google Review",
+      "place": "Jaipur",
+      "photo": "assets/images/unsplash_1534528741775-53994a69daeb_fab751.jpg"
+    }
+  ]
+}
